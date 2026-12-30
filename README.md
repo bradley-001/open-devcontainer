@@ -24,6 +24,7 @@ To pin a version, replace `latest` with a tag such as `v1.0.0`.
 | Area      | Tools                                                                     |
 | --------- | ------------------------------------------------------------------------- |
 | Languages | Rust, Go, Node (LTS, via nvm), Python (via uv), Bun, Java (via sdkman)    |
+| Web       | Vite+ (`vp`)                                                              |
 | C and C++ | gcc, clang, cmake, ninja                                                  |
 | Shell     | zsh with oh-my-zsh, fzf, autosuggestions and syntax highlighting          |
 | Utilities | git, ssh, gpg, ripgrep, curl, wget, vim, nano, dig, nslookup, zip, man    |
