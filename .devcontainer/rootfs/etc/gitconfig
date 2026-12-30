@@ -1,0 +1,15 @@
+[init]
+	defaultBranch = master
+[pull]
+	rebase = true
+[branch]
+	autoSetupRebase = always
+[rebase]
+	autoStash = true
+	autoSquash = true
+[push]
+	autoSetupRemote = true
+[commit]
+	gpgSign = true
+[tag]
+	gpgSign = true

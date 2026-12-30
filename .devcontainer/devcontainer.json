@@ -1,0 +1,21 @@
+{
+  "name": "open-dev",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "forwardPorts": [
+    3000,
+    3001,
+    3002,
+    3003
+  ],
+  "postCreateCommand": "echo Dev Container Ready!",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "zsh"
+      }
+    }
+  },
+  "remoteUser": "vscode"
+}
